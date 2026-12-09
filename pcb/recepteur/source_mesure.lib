@@ -1,0 +1,6 @@
+* Source "mesure PicoScope" a utiliser sur un symbole de source (VDC) dans KiCad
+* Broche 1 (+) = noeud p, broche 2 (-) = noeud n
+.subckt MESURE p n
+a_mesure %vd([p n]) src_mesure
+.model src_mesure filesource (file="/Users/sebastien/ecole/EPB/BA2/projet/kicad/cpl_rcp_pcb/mesure_25kbits.txt" amploffset=[0] amplscale=[1] timeoffset=0 timescale=1 timerelative=false amplstep=false)
+.ends MESURE

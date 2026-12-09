@@ -1,0 +1,4 @@
+* Source de tension qui rejoue la mesure PicoScope (fichier mesure_25kbits.txt)
+* Remplacer "in" par le nom exact du noeud d'entree (voir la netlist : "in" ou "/in")
+a_mesure %vd([in 0]) src_mesure
+.model src_mesure filesource (file="/Users/sebastien/ecole/EPB/BA2/projet/kicad/cpl_rcp_pcb/mesure_25kbits.txt" amploffset=[0] amplscale=[1] timeoffset=0 timescale=1 timerelative=false amplstep=false)
